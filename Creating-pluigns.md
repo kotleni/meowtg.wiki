@@ -17,3 +17,5 @@ export default class BasePlugin {
     pluginsProcessor: PluginsProcessor;
 }
 ``` 
+
+Example plugin: [https://github.com/kotleni/meowtg-plugins/blob/main/official/id.ts](https://github.com/kotleni/meowtg-plugins/blob/main/official/id.ts)
