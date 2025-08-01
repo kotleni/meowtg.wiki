@@ -7,17 +7,20 @@ git clone https://github.com/kotleni/meowtg
 cd meowtg
 ```
 
-**2. Build & up docker container**
+**2. Configure ENV variables**<br>
+Rename `example.env` to `.env` and fill Telegram App values from [https://my.telegram.org/](https://my.telegram.org/)
+
+**3. Build & up docker container**
 ```bash
 docker compose up -d --build
 ```
 
-**3. Start wizard mode to authorize**
+**4. Start wizard mode to authorize**
 ```bash
 docker compose exec -it prod npm run prod -- --wizard
 ```
 
-**4. Restart container**
+**5. Restart container**
 ```bash
 docker compose restart
 ```
@@ -33,7 +36,10 @@ git clone https://github.com/kotleni/meowtg
 cd MeowTG
 ```
 
-**2. Install dependencies**
+**2. Configure ENV variables**<br>
+Rename `example.env` to `.env` and fill Telegram App values from [https://my.telegram.org/](https://my.telegram.org/)
+
+**3. Install dependencies**
 ```bash
 # Install system-wide tools (as root)
 sudo pacman -Sy nodejs npm
@@ -42,7 +48,7 @@ sudo pacman -Sy nodejs npm
 npm i
 ```
 
-**3. Run the user bot**
+**4. Run the user bot**
 ```bash
 npm run run
 ```
