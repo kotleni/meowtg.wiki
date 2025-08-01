@@ -29,7 +29,7 @@ Best for direct installation on your system.
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/kotleni/MeowTG
+git clone https://github.com/kotleni/meowtg
 cd MeowTG
 ```
 
