@@ -1,3 +1,29 @@
+## 🐳 **Docker Compose deployment (Recommended)**
+The recommended method for a clean, containerized setup.
+
+**1. Clone repository**
+```bash
+git clone https://github.com/kotleni/meowtg
+cd meowtg
+```
+
+**2. Build & up docker container**
+```bash
+docker compose up -d --build
+```
+
+**3. Start wizard mode to authorize**
+```bash
+docker compose exec -it prod npm run prod -- --wizard
+```
+
+**4. Restart container**
+```bash
+docker compose restart
+```
+
+Next time when you want to start userbot do `docker compose up -d` or `docker compose down` to stop.
+
 ## 🖥️ **Manual install (Arch Linux)**
 Best for direct installation on your system.
 
@@ -21,18 +47,3 @@ npm i
 npm run run
 ```
 ---
-
-## 🐳 **Docker deployment**
-The recommended method for a clean, containerized setup.
-
-**1. Pull the Docker Image**
-```bash
-docker pull kotleni/meowtg:latest
-```
-
-**2. Run as a Background Service**
-
-Use this command to run the bot in the background.
-
-```bash
-docker run -d --restart always --name meowtg kotleni/meowtg:latest
